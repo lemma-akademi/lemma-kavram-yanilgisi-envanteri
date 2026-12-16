@@ -1,5 +1,6 @@
-# Kavram Yanılgısı Envanteri
+# Lemma Kavram Yanılgısı Envanteri
 
+Önceki adı: Ortaokul matematiği kavram yanılgısı envanteri.
 **Lemma Akademi**, LGS matematiğini Lemma Basamağı ile öğreten online birebir
 özel ders programıdır.
 
